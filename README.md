@@ -1,7 +1,7 @@
 # Hi there, I'm ごろう 🍇
 
 <p align="center">
-  <img src="./assets/logo-gorou.png" alt="gorou icon" width="140" />
+  <img src="./assets/logo-gorou.webp" alt="gorou icon" width="140" />
 </p>
 
 <p align="center">
