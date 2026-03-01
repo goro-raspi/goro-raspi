@@ -34,7 +34,8 @@
 
 ## 🚀 What I'm building
 
-- WebP変換ツール（React + Vite / GitHub Pages）
+- [WebP変換ツール](https://goro-raspi.github.io/webp-converter-pages/)（React + Vite / GitHub Pages）
+- [iPhone Icon Maker](https://goro-raspi.github.io/iphone-icon-maker-pages/)（1024x1024 PNG生成 / GitHub Pages）
 - OpenClaw運用の自動化（バックアップ・同期・日次運用）
 - コンテンツ運用フロー（Zenn / note / X の下書き〜公開導線）
 
